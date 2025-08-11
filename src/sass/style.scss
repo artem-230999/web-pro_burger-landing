@@ -1,0 +1,11 @@
+// Libs
+// @use 'libs/normalize';
+
+// Base
+@use 'base/fonts';
+@use 'base/reset';
+@use 'base/global';
+
+// Blocks
+@use 'blocks/header';
+@use 'blocks/footer';
